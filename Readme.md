@@ -24,10 +24,12 @@
   <a href="https://github.com/DwaipayanDutta/traceharbor"><img src="./assets/proj-traceharbor.svg" width="100%" alt="01 TraceHarbor — Local-first debugger and observability workbench for AI agents (Collaborator)" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/DwaipayanDutta/resume_builder"><img src="./assets/proj-resumebuilder.svg" width="49%" alt="02 Resume Builder — Tailor resumes across 100+ LLMs, Claude, or Ollama (Collaborator)" /></a>&nbsp;&nbsp;<a href="https://github.com/Shivam-2310/autopay-recovery-voice-agent"><img src="./assets/proj-payease.svg" width="49%" alt="03 PayEase — Outbound autopay recovery voice agent" /></a>
+  <a href="https://github.com/DwaipayanDutta/resume_builder"><img src="./assets/proj-resumebuilder.svg" width="405" alt="02 Resume Builder — Tailor resumes across 100+ LLMs, Claude, or Ollama (Collaborator)" /></a>
+  <a href="https://github.com/Shivam-2310/autopay-recovery-voice-agent"><img src="./assets/proj-payease.svg" width="405" alt="03 PayEase — Outbound autopay recovery voice agent" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Shivam-2310/AgentBuilder"><img src="./assets/proj-agentbuilder.svg" width="49%" alt="04 AgentBuilder — Conversational no-code RAG & NL2SQL studio" /></a>&nbsp;&nbsp;<a href="https://github.com/Shivam-2310/Server_Management_Console/tree/dev"><img src="./assets/proj-serverconsole.svg" width="49%" alt="05 Server Management Console — Java Spring Boot & Gemini control plane" /></a>
+  <a href="https://github.com/Shivam-2310/AgentBuilder"><img src="./assets/proj-agentbuilder.svg" width="405" alt="04 AgentBuilder — Conversational no-code RAG & NL2SQL studio" /></a>
+  <a href="https://github.com/Shivam-2310/Server_Management_Console/tree/dev"><img src="./assets/proj-serverconsole.svg" width="405" alt="05 Server Management Console — Java Spring Boot & Gemini control plane" /></a>
 </p>
 
 ---
@@ -64,13 +66,12 @@ Scalable Backend & Platform
 ### GitHub Activity
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats-fast.vercel.app/api?username=Shivam-2310&show_icons=true&include_all_commits=true&hide_rank=true&bg_color=1e282c&border_color=2f3e46&border_radius=10&title_color=f4efe6&icon_color=d1603d&text_color=cad2c5&card_width=430" alt="GitHub Stats" />
-  &nbsp;&nbsp;
-  <img width="48%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Shivam-2310&layout=compact&hide=html,css&langs_count=6&bg_color=1e282c&border_color=2f3e46&border_radius=10&title_color=f4efe6&text_color=cad2c5&card_width=430" alt="Most Used Languages" />
+  <img width="405" src="https://github-readme-stats-fast.vercel.app/api?username=Shivam-2310&show_icons=true&include_all_commits=true&hide_rank=true&bg_color=1e282c&border_color=2f3e46&border_radius=10&title_color=f4efe6&icon_color=d1603d&text_color=cad2c5&card_width=430" alt="GitHub Stats" />
+  <img width="405" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Shivam-2310&layout=compact&hide=html,css&langs_count=6&bg_color=1e282c&border_color=2f3e46&border_radius=10&title_color=f4efe6&text_color=cad2c5&card_width=430" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img width="58%" src="https://streak-stats.demolab.com?user=Shivam-2310&background=1E282C&border=2F3E46&stroke=2F3E46&border_radius=10&ring=D1603D&fire=D1603D&currStreakLabel=F4EFE6&sideLabels=CAD2C5&currStreakNum=F4EFE6&sideNums=F4EFE6&dates=84A98C" alt="GitHub Streak" />
+  <img width="495" src="https://streak-stats.demolab.com?user=Shivam-2310&background=1E282C&border=2F3E46&stroke=2F3E46&border_radius=10&ring=D1603D&fire=D1603D&currStreakLabel=F4EFE6&sideLabels=CAD2C5&currStreakNum=F4EFE6&sideNums=F4EFE6&dates=84A98C" alt="GitHub Streak" />
 </p>
 
 ```text
