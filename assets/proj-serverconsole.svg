@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 196" width="588" height="196" role="img" aria-label="05 Server Management Console">
+  <defs>
+    <clipPath id="cp-sc"><rect x="0.75" y="0.75" width="586.5" height="194.5" rx="12"/></clipPath>
+    <radialGradient id="g-sc" cx="95%" cy="10%" r="50%">
+      <stop offset="0%" stop-color="#E8B288" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#1B2529" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#cp-sc)">
+    <rect width="588" height="196" fill="#1B2529"/>
+    <rect width="588" height="196" fill="url(#g-sc)"/>
+    <!-- Thin top accent hairline -->
+    <rect x="0" y="0" width="588" height="3" fill="#E8B288" fill-opacity="0.88"/>
+
+    <!-- Minimal corner motif -->
+    <g transform="translate(462, 54)" opacity="0.26" stroke="#E8B288" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="0" y="0" width="76" height="54" rx="5"/>
+      <path d="M 8 34 L 22 34 L 29 18 L 38 42 L 46 24 L 54 34 L 68 34"/>
+    </g>
+
+    <!-- Content -->
+    <g transform="translate(28, 30)">
+      <text x="0" y="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#E8B288" letter-spacing="1.1">05</text>
+      <line x1="25" y1="8" x2="43" y2="8" stroke="#E8B288" stroke-opacity="0.5" stroke-width="1"/>
+      <text x="53" y="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#8A9C97" letter-spacing="1.2">JAVA · AI OPS</text>
+
+      <text x="0" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#F4EFE6" letter-spacing="-0.4">Server Management Console</text>
+
+      <text x="0" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" fill="#BAC6C2">Control plane for Spring Boot &amp; frontend services with</text>
+      <text x="0" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" fill="#BAC6C2">WebSockets, RBAC lifecycle ops &amp; Gemini risk scoring.</text>
+
+      <line x1="0" y1="120" x2="532" y2="120" stroke="#2E3D42" stroke-width="1"/>
+      <text x="0" y="141" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" fill="#8A9C97" letter-spacing="0.3">Java  ·  Spring Boot  ·  Gemini  ·  WebSocket</text>
+    </g>
+
+    <text x="560" y="42" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#E8B288" fill-opacity="0.9">↗</text>
+  </g>
+  <rect x="0.75" y="0.75" width="586.5" height="194.5" rx="12" fill="none" stroke="#2E3D42" stroke-width="1"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 196" width="588" height="196" role="img" aria-label="04 AgentBuilder">
+  <defs>
+    <clipPath id="cp-ab"><rect x="0.75" y="0.75" width="586.5" height="194.5" rx="12"/></clipPath>
+    <radialGradient id="g-ab" cx="95%" cy="10%" r="50%">
+      <stop offset="0%" stop-color="#84A98C" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#1B2529" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#cp-ab)">
+    <rect width="588" height="196" fill="#1B2529"/>
+    <rect width="588" height="196" fill="url(#g-ab)"/>
+    <!-- Thin top accent hairline -->
+    <rect x="0" y="0" width="588" height="3" fill="#84A98C" fill-opacity="0.88"/>
+
+    <!-- Minimal corner motif -->
+    <g transform="translate(466, 52)" opacity="0.28" stroke="#84A98C" stroke-width="1.3" fill="none">
+      <line x1="12" y1="30" x2="38" y2="10"/>
+      <line x1="12" y1="30" x2="38" y2="50"/>
+      <line x1="38" y1="10" x2="66" y2="30"/>
+      <line x1="38" y1="50" x2="66" y2="30"/>
+      <circle cx="12" cy="30" r="6" fill="#1B2529"/>
+      <circle cx="38" cy="10" r="5" fill="#1B2529"/>
+      <circle cx="38" cy="50" r="5" fill="#1B2529"/>
+      <circle cx="66" cy="30" r="6" fill="#84A98C" fill-opacity="0.35"/>
+    </g>
+
+    <!-- Content -->
+    <g transform="translate(28, 30)">
+      <text x="0" y="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#84A98C" letter-spacing="1.1">04</text>
+      <line x1="25" y1="8" x2="43" y2="8" stroke="#84A98C" stroke-opacity="0.5" stroke-width="1"/>
+      <text x="53" y="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#8A9C97" letter-spacing="1.2">AGENT PLATFORM</text>
+
+      <text x="0" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#F4EFE6" letter-spacing="-0.4">AgentBuilder</text>
+
+      <text x="0" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" fill="#BAC6C2">Conversational no-code studio to build and deploy RAG</text>
+      <text x="0" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" fill="#BAC6C2">and read-only NL2SQL agents with SSE &amp; shareable URLs.</text>
+
+      <line x1="0" y1="120" x2="532" y2="120" stroke="#2E3D42" stroke-width="1"/>
+      <text x="0" y="141" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" fill="#8A9C97" letter-spacing="0.3">Python  ·  FastAPI  ·  ChromaDB  ·  React</text>
+    </g>
+
+    <text x="560" y="42" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#84A98C" fill-opacity="0.9">↗</text>
+  </g>
+  <rect x="0.75" y="0.75" width="586.5" height="194.5" rx="12" fill="none" stroke="#2E3D42" stroke-width="1"/>
+</svg>
