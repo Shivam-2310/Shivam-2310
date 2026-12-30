@@ -2,71 +2,14 @@
   <style>
     /* Smooth 60fps CSS @keyframes — supported in GitHub sandbox (style-src 'unsafe-inline') */
 
-    /* 1. Lock-step linear typewriter reveal + backspace (exact Chrome-measured widths: Shivam=223.4px, Nagpal.=225.1px) */
-    .reveal-1 {
-      animation: type1 7.6s linear infinite;
+    /* 1. Anchored wordmark (no competing double-typewriter) with a calm breathing terracotta cursor */
+    .caret-rest {
+      animation: caretBreathe 1.4s ease-in-out infinite;
     }
-    .reveal-2 {
-      animation: type2 7.6s linear infinite;
-    }
-    .caret-1 {
-      animation: c1 7.6s linear infinite;
-    }
-    .caret-2 {
-      animation: c2 7.6s linear infinite;
-    }
-
-    /* Line 1 ("Shivam"): types 0->15%, holds 15->90%, backspaces 90->95%, rests 95->100% */
-    @keyframes type1 {
-      0%    { width: 0px; }
-      15%   { width: 229px; }
-      90%   { width: 229px; }
-      95%   { width: 0px; }
-      100%  { width: 0px; }
-    }
-    @keyframes c1 {
-      0%     { transform: translateX(0px);   opacity: 1; }
-      15%    { transform: translateX(229px); opacity: 1; }
-      15.4%  { transform: translateX(229px); opacity: 0; }
-      89.9%  { transform: translateX(229px); opacity: 0; }
-      90%    { transform: translateX(229px); opacity: 1; }
-      95%    { transform: translateX(0px);   opacity: 1; }
-      99.5%  { transform: translateX(0px);   opacity: 1; }
-      100%   { transform: translateX(0px);   opacity: 1; }
-    }
-
-    /* Line 2 ("Nagpal."): types 15.5->31%, holds 31->85% with steady blink, backspaces 85->90% */
-    @keyframes type2 {
-      0%, 15.5% { width: 0px; }
-      31%       { width: 231px; }
-      85%       { width: 231px; }
-      90%       { width: 0px; }
-      100%      { width: 0px; }
-    }
-    @keyframes c2 {
-      0%, 15.4% { transform: translateX(0px);   opacity: 0; }
-      15.5%     { transform: translateX(0px);   opacity: 1; }
-      31%       { transform: translateX(231px); opacity: 1; }
-      37%       { transform: translateX(231px); opacity: 1; }
-      37.1%     { transform: translateX(231px); opacity: 0; }
-      43%       { transform: translateX(231px); opacity: 0; }
-      43.1%     { transform: translateX(231px); opacity: 1; }
-      50%       { transform: translateX(231px); opacity: 1; }
-      50.1%     { transform: translateX(231px); opacity: 0; }
-      56%       { transform: translateX(231px); opacity: 0; }
-      56.1%     { transform: translateX(231px); opacity: 1; }
-      63%       { transform: translateX(231px); opacity: 1; }
-      63.1%     { transform: translateX(231px); opacity: 0; }
-      69%       { transform: translateX(231px); opacity: 0; }
-      69.1%     { transform: translateX(231px); opacity: 1; }
-      76%       { transform: translateX(231px); opacity: 1; }
-      76.1%     { transform: translateX(231px); opacity: 0; }
-      82%       { transform: translateX(231px); opacity: 0; }
-      82.1%     { transform: translateX(231px); opacity: 1; }
-      85%       { transform: translateX(231px); opacity: 1; }
-      90%       { transform: translateX(0px);   opacity: 1; }
-      90.1%     { transform: translateX(0px);   opacity: 0; }
-      100%      { transform: translateX(0px);   opacity: 0; }
+    @keyframes caretBreathe {
+      0%, 40%  { opacity: 1; }
+      55%, 90% { opacity: 0.12; }
+      100%     { opacity: 1; }
     }
 
     /* 2. Gentle living sun halos */
@@ -204,13 +147,6 @@
       <rect x="0.75" y="0.75" width="1198.5" height="518.5" rx="14"/>
     </clipPath>
 
-    <clipPath id="typeLine1">
-      <rect class="reveal-1" x="0" y="20" width="229" height="86"/>
-    </clipPath>
-    <clipPath id="typeLine2">
-      <rect class="reveal-2" x="0" y="90" width="231" height="88"/>
-    </clipPath>
-
     <linearGradient id="scrim" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#202E32" stop-opacity="0.93"/>
       <stop offset="35%" stop-color="#202E32" stop-opacity="0.82"/>
@@ -287,11 +223,10 @@
       <circle class="dot-core" cx="4.5" cy="4" r="3.5" fill="#D1603D"/>
       <text x="18" y="8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#CAD4D0" letter-spacing="1.8">SHIVAM-2310 · AI &amp; BACKEND SYSTEMS</text>
 
-      <!-- Looping Typewriter Display Name + terracotta cursor -->
-      <text x="0" y="86" clip-path="url(#typeLine1)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="66" font-weight="800" fill="#F8F5EF" letter-spacing="-1.9">Shivam</text>
-      <text x="0" y="156" clip-path="url(#typeLine2)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="66" font-weight="800" fill="#F8F5EF" letter-spacing="-1.9">Nagpal<tspan fill="#D1603D">.</tspan></text>
-      <rect class="caret-1" x="0" y="34" width="3.5" height="58" rx="1.75" fill="#D1603D"/>
-      <rect class="caret-2" x="0" y="104" width="3.5" height="58" rx="1.75" fill="#D1603D"/>
+      <!-- Anchored Display Wordmark + calm breathing terracotta cursor -->
+      <text x="0" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="66" font-weight="800" fill="#F8F5EF" letter-spacing="-1.9">Shivam</text>
+      <text x="0" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="66" font-weight="800" fill="#F8F5EF" letter-spacing="-1.9">Nagpal<tspan fill="#D1603D">.</tspan></text>
+      <rect class="caret-rest" x="233" y="106" width="3.5" height="54" rx="1.75" fill="#D1603D"/>
 
       <!-- Role & tagline -->
       <text x="2" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#ECE8DF" letter-spacing="-0.1">AI Systems &amp; Backend Engineer</text>
