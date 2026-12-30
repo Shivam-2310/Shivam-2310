@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="#projects"><img src="./assets/hero.svg?v=4" width="100%" alt="Shivam Nagpal — AI Systems & Backend Engineer" /></a>
+  <a href="#projects"><img src="./assets/hero.svg?v=5" width="100%" alt="Shivam Nagpal — AI Systems & Backend Engineer" /></a>
 </p>
 
 <p align="center"><a href="https://www.linkedin.com/in/shivam-nagpal23/"><img src="https://img.shields.io/badge/LinkedIn-1E282C?style=flat-square&logo=linkedin&logoColor=F4EFE6" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:shivamnagpalwork23@gmail.com"><img src="https://img.shields.io/badge/Email-1E282C?style=flat-square&logo=gmail&logoColor=D1603D" alt="Email" /></a>&nbsp;&nbsp;<a href="https://github.com/Shivam-2310?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1E282C?style=flat-square&logo=github&logoColor=F4EFE6" alt="Repositories" /></a>&nbsp;&nbsp;<img src="https://komarev.com/ghpvc/?username=Shivam-2310&label=views&color=D1603D&labelColor=1E282C&style=flat-square" alt="Profile views" /></p>
@@ -65,20 +65,28 @@ Scalable Backend & Platform
 
 ### GitHub Activity
 
+<br/>
+
 <p align="center">
-  <img width="405" src="https://github-readme-stats-fast.vercel.app/api?username=Shivam-2310&show_icons=true&include_all_commits=true&hide_rank=true&bg_color=1e282c&border_color=2f3e46&border_radius=10&title_color=f4efe6&icon_color=d1603d&text_color=cad2c5&card_width=430" alt="GitHub Stats" />
+  <img width="405" src="https://github-readme-stats-fast.vercel.app/api?username=Shivam-2310&show_icons=true&include_all_commits=true&hide_rank=true&line_height=20&bg_color=1e282c&border_color=2f3e46&border_radius=10&title_color=f4efe6&icon_color=d1603d&text_color=cad2c5&card_width=430" alt="GitHub Stats" />
   <img width="405" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Shivam-2310&layout=compact&hide=html,css&langs_count=6&bg_color=1e282c&border_color=2f3e46&border_radius=10&title_color=f4efe6&text_color=cad2c5&card_width=430" alt="Most Used Languages" />
 </p>
 
+<br/>
+
 <p align="center">
-  <img width="495" src="https://streak-stats.demolab.com?user=Shivam-2310&background=1E282C&border=2F3E46&stroke=2F3E46&border_radius=10&ring=D1603D&fire=D1603D&currStreakLabel=F4EFE6&sideLabels=CAD2C5&currStreakNum=F4EFE6&sideNums=F4EFE6&dates=84A98C" alt="GitHub Streak" />
+  <img width="520" src="https://streak-stats.demolab.com?user=Shivam-2310&background=1E282C&border=2F3E46&stroke=2F3E46&border_radius=10&ring=D1603D&fire=D1603D&currStreakLabel=F4EFE6&sideLabels=CAD2C5&currStreakNum=F4EFE6&sideNums=F4EFE6&dates=84A98C" alt="GitHub Streak" />
 </p>
+
+<br/>
 
 ```text
 > Good guardrails beat clever prompts.
 > Failover, caching, and backpressure are features — not afterthoughts.
 > models evolve fast  ·  resilient backends compound
 ```
+
+<br/>
 
 <p align="center">
   <sub><a href="mailto:shivamnagpalwork23@gmail.com">shivamnagpalwork23@gmail.com</a></sub>
