@@ -2,15 +2,7 @@
   <style>
     /* Smooth 60fps CSS @keyframes — supported in GitHub sandbox (style-src 'unsafe-inline') */
 
-    /* 1. Anchored wordmark (no competing double-typewriter) with a calm breathing terracotta cursor */
-    .caret-rest {
-      animation: caretBreathe 1.4s ease-in-out infinite;
-    }
-    @keyframes caretBreathe {
-      0%, 40%  { opacity: 1; fill-opacity: 1; }
-      55%, 90% { opacity: 0.12; fill-opacity: 0.12; }
-      100%     { opacity: 1; fill-opacity: 1; }
-    }
+    /* 1. Clean anchored editorial wordmark (no overlapping cursor across OS fonts) */
 
     /* 2. Gentle living sun halos */
     .sun-halo-1 {
@@ -223,9 +215,9 @@
       <circle class="dot-core" cx="4.5" cy="4" r="3.5" fill="#D1603D"/>
       <text x="18" y="8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#CAD4D0" letter-spacing="1.8">SHIVAM-2310 · AI &amp; BACKEND SYSTEMS</text>
 
-      <!-- Anchored Display Wordmark + flow-relative breathing terracotta cursor (never overlaps dot on any OS/font) -->
+      <!-- Anchored Display Wordmark -->
       <text x="0" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="66" font-weight="800" fill="#F8F5EF" letter-spacing="-1.9">Shivam</text>
-      <text x="0" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="66" font-weight="800" fill="#F8F5EF" letter-spacing="-1.9">Nagpal<tspan fill="#D1603D">.</tspan><tspan class="caret-rest" fill="#D1603D" font-weight="300" font-size="58" dx="8" dy="-4">|</tspan></text>
+      <text x="0" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="66" font-weight="800" fill="#F8F5EF" letter-spacing="-1.9">Nagpal<tspan fill="#D1603D">.</tspan></text>
 
       <!-- Role & tagline -->
       <text x="2" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#ECE8DF" letter-spacing="-0.1">AI Systems &amp; Backend Engineer</text>
