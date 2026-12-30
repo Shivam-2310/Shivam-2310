@@ -1,20 +1,20 @@
-<div align="center">
+<p align="center">
   <a href="#projects"><img src="./assets/hero.svg" width="100%" alt="Shivam Nagpal — AI Systems & Backend Engineer" /></a>
-</div>
+</p>
 
 <p align="center"><a href="https://www.linkedin.com/in/shivam-nagpal23/"><img src="https://img.shields.io/badge/LinkedIn-1E282C?style=flat-square&logo=linkedin&logoColor=F4EFE6" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:shivamnagpalwork23@gmail.com"><img src="https://img.shields.io/badge/Email-1E282C?style=flat-square&logo=gmail&logoColor=D1603D" alt="Email" /></a>&nbsp;&nbsp;<a href="https://github.com/Shivam-2310?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1E282C?style=flat-square&logo=github&logoColor=F4EFE6" alt="Repositories" /></a>&nbsp;&nbsp;<img src="https://komarev.com/ghpvc/?username=Shivam-2310&label=views&color=D1603D&labelColor=1E282C&style=flat-square" alt="Profile views" /></p>
 
-<div align="center">
+<p align="center">
   <a href="https://github.com/Shivam-2310"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=1300&color=CAD2C5&center=true&vCenter=true&width=640&height=28&lines=Multi-agent+AI%2C+hybrid+RAG+%26+NL2SQL+systems;Scalable+backends%2C+event+pipelines+%26+microservices;Python+(FastAPI+%C2%B7+Flask)+%26+Java+(Spring+Boot)+at+scale" alt="Focus areas" /></a>
-</div>
+</p>
 
-<br/>
+<p align="center">
+  I build production <strong>AI systems</strong> and <strong>scalable backends</strong> — multi-agent workflows, real-time voice support calling, hybrid RAG / NL2SQL pipelines, and LLM gateways running on event-driven <strong>Python</strong> and <strong>Java</strong> microservices.
+</p>
 
-<img src="./assets/impact.svg" width="100%" alt="Selected Impact at Nagarro — 7-route Multi-Agent KMS, 85%+ SQL accuracy, 50% less manual support calling, 40% lower API cost, 350+ secured REST endpoints, 3M-row async exports" />
-
-<br/>
-
-I build production **AI systems** and **scalable backends** — multi-agent workflows, real-time voice agents, hybrid RAG / NL2SQL pipelines, and LLM gateways running on event-driven **Python** and **Java** microservices. Currently an Engineer at **Nagarro**, focused on reliability, low latency, and clean system design.
+<p align="center">
+  <img src="./assets/timeline.svg" width="100%" alt="Journey — Silver Touch (SWE Intern, 2023), NIC (Summer Intern, 2024), Vigyapan Mart (SWE Intern, 2025), Nagarro (Engineer, 2025–Present)" />
+</p>
 
 ---
 
@@ -60,6 +60,8 @@ Scalable Backend & Platform
 | **Cloud & DevOps** | ![Docker](https://img.shields.io/badge/Docker-1E282C?style=flat-square&logo=docker&logoColor=CAD2C5) ![Kubernetes](https://img.shields.io/badge/Kubernetes-1E282C?style=flat-square&logo=kubernetes&logoColor=CAD2C5) ![Azure](https://img.shields.io/badge/Azure-1E282C?style=flat-square) ![AWS](https://img.shields.io/badge/AWS-1E282C?style=flat-square) ![GCP](https://img.shields.io/badge/GCP-1E282C?style=flat-square&logo=googlecloud&logoColor=E8B288) ![Jenkins](https://img.shields.io/badge/Jenkins-1E282C?style=flat-square&logo=jenkins&logoColor=D1603D) ![Terraform](https://img.shields.io/badge/Terraform-1E282C?style=flat-square&logo=terraform&logoColor=CAD2C5) ![Git](https://img.shields.io/badge/Git-1E282C?style=flat-square&logo=git&logoColor=D1603D) |
 
 ---
+
+### GitHub Activity
 
 <p align="center">
   <img width="48%" src="https://github-readme-stats-fast.vercel.app/api?username=Shivam-2310&show_icons=true&include_all_commits=true&hide_rank=true&bg_color=1e282c&border_color=2f3e46&border_radius=10&title_color=f4efe6&icon_color=d1603d&text_color=cad2c5&card_width=430" alt="GitHub Stats" />
