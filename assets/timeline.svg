@@ -1,45 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 146" width="1200" height="146" role="img" aria-label="Journey — Silver Touch (SWE Intern, 2023), NIC (Summer Intern, 2024), Vigyapan Mart (SWE Intern, 2025), Nagarro (Engineer, 2025–Present)">
+  <style>
+    .t-ring {
+      transform-origin: 1052px 62px;
+      animation: tRipple 2.2s ease-out infinite;
+    }
+    @keyframes tRipple {
+      0%   { transform: scale(0.75); opacity: 0.72; }
+      100% { transform: scale(2.4); opacity: 0; }
+    }
+    .t-flow {
+      stroke-dasharray: 12 10;
+      animation: tDash 2.6s linear infinite;
+    }
+    @keyframes tDash {
+      from { stroke-dashoffset: 44; }
+      to   { stroke-dashoffset: 0; }
+    }
+  </style>
   <rect x="0.75" y="0.75" width="1198.5" height="144.5" rx="12" fill="#F4EFE6" stroke="#DDD4C3" stroke-width="1"/>
 
-  <!-- Eyebrow -->
   <rect x="48" y="24" width="20" height="2.5" rx="1.25" fill="#D1603D"/>
   <text x="78" y="29" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#5A676A" letter-spacing="1.6">JOURNEY</text>
   <text x="1152" y="29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#7D8684" letter-spacing="1.0">CURRENT · ENGINEER @ NAGARRO</text>
 
-  <!-- Horizontal timeline rail (4 evenly spaced nodes: x = 148, 449, 750, 1052) -->
   <line x1="60" y1="62" x2="1140" y2="62" stroke="#D7CEBC" stroke-width="1.5"/>
-  <line x1="148" y1="62" x2="1052" y2="62" stroke="#D1603D" stroke-opacity="0.55" stroke-width="2"/>
+  <line class="t-flow" x1="148" y1="62" x2="1052" y2="62" stroke="#D1603D" stroke-opacity="0.75" stroke-width="2.2"/>
 
-  <!-- Stop 1: Silver Touch (2023) -->
   <g transform="translate(148, 0)">
     <circle cx="0" cy="62" r="5" fill="#F4EFE6" stroke="#7A8789" stroke-width="2"/>
     <text x="0" y="90" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#2A373A">Silver Touch</text>
     <text x="0" y="110" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5A676A">SWE Intern</text>
     <text x="0" y="128" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#7D8684">2023</text>
   </g>
-
-  <!-- Stop 2: NIC (2024) -->
   <g transform="translate(449, 0)">
     <circle cx="0" cy="62" r="5" fill="#F4EFE6" stroke="#7A8789" stroke-width="2"/>
     <text x="0" y="90" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#2A373A">NIC</text>
     <text x="0" y="110" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5A676A">Summer Intern</text>
     <text x="0" y="128" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#7D8684">2024</text>
   </g>
-
-  <!-- Stop 3: Vigyapan Mart (2025) -->
   <g transform="translate(750, 0)">
     <circle cx="0" cy="62" r="5" fill="#F4EFE6" stroke="#7A8789" stroke-width="2"/>
     <text x="0" y="90" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#2A373A">Vigyapan Mart</text>
     <text x="0" y="110" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5A676A">SWE Intern</text>
     <text x="0" y="128" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#7D8684">2025</text>
   </g>
-
-  <!-- Stop 4: Nagarro (Current — highlighted active terracotta dot with gentle pulse) -->
+  <circle class="t-ring" cx="1052" cy="62" r="8" fill="#D1603D" fill-opacity="0.45"/>
   <g transform="translate(1052, 0)">
-    <circle cx="0" cy="62" r="10" fill="#D1603D" fill-opacity="0.22">
-      <animate attributeName="r" values="7;13;7" dur="2.8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.65;0.1;0.65" dur="2.8s" repeatCount="indefinite"/>
-    </circle>
     <circle cx="0" cy="62" r="6" fill="#D1603D"/>
     <text x="0" y="90" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="900" fill="#1B2629">Nagarro</text>
     <text x="0" y="110" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#D1603D">Engineer</text>

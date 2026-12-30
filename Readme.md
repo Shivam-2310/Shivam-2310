@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="#projects"><img src="./assets/hero.svg" width="100%" alt="Shivam Nagpal — AI Systems & Backend Engineer" /></a>
+  <a href="#projects"><img src="./assets/hero.svg?v=2" width="100%" alt="Shivam Nagpal — AI Systems & Backend Engineer" /></a>
 </p>
 
 <p align="center"><a href="https://www.linkedin.com/in/shivam-nagpal23/"><img src="https://img.shields.io/badge/LinkedIn-1E282C?style=flat-square&logo=linkedin&logoColor=F4EFE6" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:shivamnagpalwork23@gmail.com"><img src="https://img.shields.io/badge/Email-1E282C?style=flat-square&logo=gmail&logoColor=D1603D" alt="Email" /></a>&nbsp;&nbsp;<a href="https://github.com/Shivam-2310?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1E282C?style=flat-square&logo=github&logoColor=F4EFE6" alt="Repositories" /></a>&nbsp;&nbsp;<img src="https://komarev.com/ghpvc/?username=Shivam-2310&label=views&color=D1603D&labelColor=1E282C&style=flat-square" alt="Profile views" /></p>
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/timeline.svg" width="100%" alt="Journey — Silver Touch (SWE Intern, 2023), NIC (Summer Intern, 2024), Vigyapan Mart (SWE Intern, 2025), Nagarro (Engineer, 2025–Present)" />
+  <img src="./assets/timeline.svg?v=2" width="100%" alt="Journey — Silver Touch (SWE Intern, 2023), NIC (Summer Intern, 2024), Vigyapan Mart (SWE Intern, 2025), Nagarro (Engineer, 2025–Present)" />
 </p>
 
 ---
